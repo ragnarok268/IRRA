@@ -1,0 +1,126 @@
+{
+  "engine": "0.5.0",
+  "group_count": 1,
+  "labor": {
+    "confirmed_seconds": 0,
+    "potential_seconds": null,
+    "reason": "Concurrency and active interval attribution not established; no savings inferred."
+  },
+  "limitations": "Caller attestations are not independently authenticated. Direct-mode JSON retains individual references; compact output contains samples only. No authorization to omit checks.",
+  "omitted_groups": 0,
+  "records": 5,
+  "registry": {
+    "chronology": {
+      "conclusion": "recorded timestamp order",
+      "eligible_records": 5,
+      "level": 1,
+      "missing": {},
+      "required": [
+        "start",
+        "end"
+      ],
+      "state": "available",
+      "unsupported": "actual event order"
+    },
+    "frequency": {
+      "conclusion": "recorded activity counts",
+      "eligible_records": 5,
+      "level": 1,
+      "missing": {},
+      "required": [
+        "type"
+      ],
+      "state": "available",
+      "unsupported": "necessity"
+    },
+    "labor": {
+      "conclusion": "none in this version",
+      "eligible_records": 0,
+      "level": 4,
+      "missing": {
+        "active_intervals": 5,
+        "actor": 5
+      },
+      "required": [
+        "actor",
+        "active_intervals"
+      ],
+      "state": "restricted",
+      "unsupported": "labor savings"
+    },
+    "outcomes": {
+      "conclusion": "recorded outcomes",
+      "eligible_records": 5,
+      "level": 1,
+      "missing": {},
+      "required": [
+        "outcome"
+      ],
+      "state": "available",
+      "unsupported": "verified containment"
+    },
+    "redundancy": {
+      "conclusion": "review candidate only",
+      "eligible_records": 5,
+      "level": 3,
+      "missing": {},
+      "required": [
+        "type",
+        "scope",
+        "input",
+        "snapshot",
+        "state",
+        "start",
+        "end",
+        "valid_until",
+        "source",
+        "evidence",
+        "verification",
+        "independent",
+        "mandatory",
+        "kind",
+        "dependencies",
+        "retry",
+        "outcome"
+      ],
+      "state": "available",
+      "unsupported": "authorization to omit checks"
+    },
+    "scope_comparison": {
+      "conclusion": "recorded scope frequencies",
+      "eligible_records": 5,
+      "level": 2,
+      "missing": {},
+      "required": [
+        "type",
+        "scope"
+      ],
+      "state": "available",
+      "unsupported": "redundancy"
+    }
+  },
+  "shown_groups": [
+    {
+      "count": 1,
+      "interpretation": "matching recorded conditions; root cause unverified",
+      "pattern": "query",
+      "reason_codes": [
+        "POTENTIALLY_REDUNDANT"
+      ],
+      "sample_records": [
+        [
+          "t",
+          "c",
+          "1"
+        ]
+      ],
+      "tenant": "t"
+    }
+  ],
+  "totals": {
+    "different_scope_investigation": 1,
+    "insufficient_information": 2,
+    "necessary_repetition": 1,
+    "potentially_redundant": 1
+  }
+}
