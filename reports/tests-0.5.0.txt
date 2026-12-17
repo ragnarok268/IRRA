@@ -1,0 +1,28 @@
+test_cases (test_core.Tests.test_cases) ... ok
+test_determinism (test_core.Tests.test_determinism) ... ok
+test_duplicate (test_core.Tests.test_duplicate) ... ok
+test_html (test_core.Tests.test_html) ... ok
+test_invalid (test_core.Tests.test_invalid) ... ok
+test_retry (test_core.Tests.test_retry) ... ok
+test_case_limit (test_evaluation.Evaluation.test_case_limit) ... ok
+test_coverage_default (test_evaluation.Evaluation.test_coverage_default) ... ok
+test_cross_case (test_evaluation.Evaluation.test_cross_case) ... ok
+test_late_state (test_evaluation.Evaluation.test_late_state) ... ok
+test_output_exists (test_evaluation.Evaluation.test_output_exists) ... ok
+test_unknown_and_boolean (test_evaluation.Evaluation.test_unknown_and_boolean) ... ok
+test_empty_retry (test_independent.Independent.test_empty_retry) ... ok
+test_forged_reference (test_independent.Independent.test_forged_reference) ... ok
+test_holdout (test_independent.Independent.test_holdout) ... ok
+test_basic (test_observability.Observability.test_basic) ... ok
+test_coverage (test_observability.Observability.test_coverage) ... ok
+test_missing_fields (test_observability.Observability.test_missing_fields) ... ok
+test_order (test_observability.Observability.test_order) ... ok
+test_transition (test_observability.Observability.test_transition) ... ok
+test_equivalence (test_stream.Stream.test_equivalence) ... ok
+test_reject (test_stream.Stream.test_reject) ... ok
+test_state (test_stream.Stream.test_state) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 14.435s
+
+OK
