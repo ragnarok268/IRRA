@@ -1,0 +1,6 @@
+[project]
+name = "irra"
+version = "0.5.0"
+requires-python = ">=3.10"
+dependencies = []
+license = {file = "LICENSE"}
